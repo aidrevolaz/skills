@@ -1,5 +1,7 @@
 # Скиллы для Claude Code
 
+**ИИ древолазы**: [Telegram](https://t.me/aidrevolazi) · [YouTube](https://www.youtube.com/@AI-drevolaz)
+
 | Скилл | Что делает |
 |---|---|
 | [google-merchant](google-merchant/SKILL.md) | Готовит интернет-магазин к Google Merchant Center: проверяет или создаёт товарный фид, сверяет его с сайтом, запрашивает недостающие данные, ведёт по шагам подключения и разбирает отклонения |
